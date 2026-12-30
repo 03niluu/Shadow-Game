@@ -1,0 +1,6 @@
+{
+  "name": "SHADOWBOUND: The City That Lost Its Light",
+  "description": "A dark fantasy 2D adventure puzzle-survival game where Arin and his light companion Lumi manipulate shadows and redirect light beams to restore the five crystals of the Eclipse Core.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
